@@ -100,10 +100,6 @@
   }
 }
 
-/* ==========================================================================
-   Reusable interaction utilities shared by the component library
-   ========================================================================== */
-
 @utility btn-primary {
   display: inline-flex;
   align-items: center;
