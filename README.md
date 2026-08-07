@@ -1,8 +1,8 @@
-# Distribomb 💣
+# Pawtocol 💣
 
 > Learn distributed systems by playing.
 
-Distribomb is an interactive educational platform that teaches core distributed systems concepts through short, game-like simulations instead of traditional lectures. Players explore concepts such as server authority, state synchronization, latency, and client prediction by interacting with a deterministic game world and visualizing what happens behind the scenes.
+Pawtocol is an interactive educational platform that teaches core distributed systems concepts through short, game-like simulations instead of traditional lectures. Players explore concepts such as server authority, state synchronization, latency, and client prediction by interacting with a deterministic game world and visualizing what happens behind the scenes.
 
 > **Status:** 🚧 Early MVP (actively under development)
 
@@ -52,10 +52,4 @@ The project is currently focused on building the core gameplay engine and educat
 
 ## Inspiration
 
-Distribomb draws inspiration from educational puzzle games and modern multiplayer game architecture, combining interactive learning with systems engineering concepts.
-
----
-
-## License
-
-This project is licensed under the MIT License.
+Pawtocol draws inspiration from educational puzzle games and modern multiplayer game architecture, combining interactive learning with systems engineering concepts.
