@@ -1,4 +1,4 @@
-# Pawtocol 💣
+# Pawtocol 🐾
 
 > Learn distributed systems by playing.
 
